@@ -4,7 +4,7 @@
 This wiki provides brief descriptions of all tools and nodes which are part of the [nuke_kombinat](https://github.com/falkhofmann/) repository.
 
 # Gizmos
-* [Haze](./Haze)
+* [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
 # Tools
 
 # Context Manager
