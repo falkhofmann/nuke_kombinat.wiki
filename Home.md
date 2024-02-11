@@ -5,11 +5,14 @@ This wiki provides brief descriptions of all tools and nodes which are part of t
 
 # Gizmos
 * [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
-* [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
-* [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
-* [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
-* [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
-* [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
+* [IterationRolloff](https://github.com/falkhofmann/nuke_kombinat/wiki/IterationRolloff)
+* [Kontrast](https://github.com/falkhofmann/nuke_kombinat/wiki/Kontrast)
+* [Lines](https://github.com/falkhofmann/nuke_kombinat/wiki/Lines)
+* [Mandelbrot](https://github.com/falkhofmann/nuke_kombinat/wiki/Mandelbrot)
+* [RadialGradient](https://github.com/falkhofmann/nuke_kombinat/wiki/RadialGradient)
+* [RadialRays](https://github.com/falkhofmann/nuke_kombinat/wiki/RadialRays)
+* [Ringing](https://github.com/falkhofmann/nuke_kombinat/wiki/Ringing)
+* [Vibrant](https://github.com/falkhofmann/nuke_kombinat/wiki/Vibrant)
 # Tools
 
 # Context Manager
