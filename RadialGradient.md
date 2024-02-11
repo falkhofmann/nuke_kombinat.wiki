@@ -1,0 +1,1 @@
+A simple radial gradient which is missing by default inside nuke.
