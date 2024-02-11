@@ -1,0 +1,1 @@
+A node to adjust contrast based on the amount and pivot of the curve.
