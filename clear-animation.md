@@ -1,0 +1,1 @@
+This little tool clears all animation on selected nodes
