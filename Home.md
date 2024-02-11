@@ -5,6 +5,7 @@ This wiki provides brief descriptions of all tools and nodes which are part of t
 
 # Gizmos
 * [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
+* [Haze](https://github.com/falkhofmann/nuke_kombinat/wiki/Haze)
 # Tools
 
 # Context Manager
