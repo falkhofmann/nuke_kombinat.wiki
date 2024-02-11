@@ -1,7 +1,7 @@
 Circular patterns created on a user defined position.
 
 # Result
-![image](https://github.com/falkhofmann/nuke_kombinat/assets/21419051/119ac11d-c4d4-44cc-ab65-4e351e48f285)
+![image](https://github.com/falkhofmann/nuke_kombinat/assets/21419051/6a544c0b-7d12-4b5b-84c6-ad93c2ab2e23)
 
 
 # Properties
