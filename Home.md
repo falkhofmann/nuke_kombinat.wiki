@@ -14,5 +14,6 @@ This wiki provides brief descriptions of all tools and nodes which are part of t
 * [Ringing](https://github.com/falkhofmann/nuke_kombinat/wiki/Ringing)
 * [Vibrant](https://github.com/falkhofmann/nuke_kombinat/wiki/Vibrant)
 # Tools
+* [ChannelToggle](https://github.com/falkhofmann/nuke_kombinat/wiki/ChannelToggle)
 
 # Context Manager
