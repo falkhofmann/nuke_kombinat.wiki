@@ -1,0 +1,1 @@
+Blinkscript grading node to mimic the "Vibrancy" tool from Adobe Lightroom.
