@@ -1,0 +1,1 @@
+Mock up to see if nuke can generate a Mandelbrot fractal.
