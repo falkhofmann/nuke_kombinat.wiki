@@ -19,8 +19,9 @@ This wiki provides brief descriptions of all tools and nodes which are part of t
 * [ChannelToggle](https://github.com/falkhofmann/nuke_kombinat/wiki/ChannelToggle)
 * [clear animation](https://github.com/falkhofmann/nuke_kombinat/wiki/clear-animation)
 * [cornerpin ref frame](https://github.com/falkhofmann/nuke_kombinat/wiki/cornerpin-ref-frame)
-* [delete all viewer nodes(https://github.com/falkhofmann/nuke_kombinat/wiki/delete-all-viewer)
+* [delete all viewer nodes](https://github.com/falkhofmann/nuke_kombinat/wiki/delete-all-viewer)
 ## Viewer
-* [cycle LUT]
+* [cycle LUT](https://github.com/falkhofmann/nuke_kombinat/wiki/Cycle-LUTs)
 
 # Context Manager
+* [Context Manager](https://github.com/falkhofmann/nuke_kombinat/wiki/Context-Manager)
